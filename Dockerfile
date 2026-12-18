@@ -27,7 +27,7 @@ RUN CGO_ENABLED=0 go build -o /go/bin/uhc-auth-proxy
 ############################
 # STEP 2 build a small image
 ############################
-FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:9df4ea446bca838eee1e6404ecac12c1824c0a2f1945aaf6f5b720f2188339b0
+FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:c230414cb9b0030891a550d6d110a477ae4e8246141d5cfbefb665cbd6d088d8
 
 # Copy our static executable.
 COPY --from=builder /go/bin/uhc-auth-proxy /go/bin/uhc-auth-proxy
