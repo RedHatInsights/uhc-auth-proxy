@@ -10,7 +10,7 @@ require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/mitchellh/go-homedir v1.1.0
 	github.com/onsi/ginkgo/v2 v2.34.0
-	github.com/onsi/gomega v1.43.1
+	github.com/onsi/gomega v1.45.0
 	github.com/prashantv/gostub v1.1.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/redhatinsights/platform-go-middlewares/v2 v2.1.0
