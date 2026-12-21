@@ -2,7 +2,7 @@
 ############################
 # STEP 1 build executable binary
 ############################
-FROM registry.access.redhat.com/hi/go:1.27.4-fips-builder@sha256:b1b67dee715182667391b1dd518a3935a95f2360fd96fc633d34a410bd592e1e AS builder
+FROM registry.access.redhat.com/hi/go:1.27.5-fips-builder@sha256:2ec74b42fd37010e5fd416a29d5a96507a635dc3ef1ba66f9233818698c50cb4 AS builder
 
 LABEL name="uhc-auth-proxy" \
       summary="UHC Auth Proxy - OpenShift Cluster Authentication Service" \
